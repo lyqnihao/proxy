@@ -31,60 +31,6 @@ dns:
     - https://1.1.1.1/dns-query
     - https://1.0.0.1/dns-query
 proxies:
-  - type: vless
-    name: 🇺🇸_US_美国_IPV4
-    server: 172.233.129.172
-    port: 443
-    uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-      short-id: 5818adc3
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇺🇸_US_美国_IPV4 (2)
-    server: 172.236.227.60
-    port: 443
-    uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
-      short-id: 664c1530
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇸🇬_SG_新加坡_IPV4
-    server: 172.104.186.185
-    port: 443
-    uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-      short-id: b29516da
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
   - type: ss
     name: 🇮🇹_IT_意大利_IPV4
     server: 202.50.253.72
@@ -103,7 +49,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹_IT_意大利_IPV4 (3)
-    server: 202.50.253.18
+    server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -111,7 +57,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹_IT_意大利_IPV4 (4)
-    server: 202.50.253.36
+    server: 202.50.253.45
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -119,12 +65,59 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹_IT_意大利_IPV4 (5)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (6)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (7)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (8)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (9)
     server: 202.50.253.27
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
     tls: false
     skip-cert-verify: false
+  - type: vmess
+    name: 🇺🇸_US_美国_IPV4
+    server: 172.66.0.1
+    port: 443
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    cipher: auto
+    alterId: 0
+    tls: true
+    servername: vmess.lbw666.dpdns.org
+    sni: vmess.lbw666.dpdns.org
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: vmess.lbw666.dpdns.org
   - type: vmess
     name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
     server: 172.67.190.164
@@ -141,9 +134,23 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
+  - type: trojan
+    name: 🇩🇪_DE_德国_IPV4
+    server: 191.44.112.170
+    port: 443
+    password: 46d221fa-e9b4-748c-4eae-019a88e42991
+    tls: true
+    servername: orbylume.my.to
+    sni: orbylume.my.to
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /tvpn-trojan/bg
+      headers:
+        Host: orbylume.my.to
   - type: vmess
-    name: 🇺🇸_US_美国_IPV4 (3)
-    server: 104.18.42.163
+    name: "@DeltaKroneckerGithub_3021_IPV4"
+    server: 172.64.145.93
     port: 443
     uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
     cipher: auto
@@ -151,59 +158,59 @@ proxies:
     tls: true
     servername: guanwang.awsno.com
     sni: guanwang.awsno.com
-    client-fingerprint: chrome
     network: ws
     ws-opts:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
   - type: vmess
-    name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-    server: 188.114.99.137
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    name: 🇨🇳_CN_中国_IPV4
+    server: 39.108.113.127
+    port: 10086
+    uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
     cipher: auto
     alterId: 0
-    tls: true
-    servername: guanwang.awsno.com
-    sni: guanwang.awsno.com
-    client-fingerprint: chrome
+    tls: false
     network: ws
     ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
+      path: /
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - 🇺🇸_US_美国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
       - 🇮🇹_IT_意大利_IPV4 (3)
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (9)
+      - 🇺🇸_US_美国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-      - 🇺🇸_US_美国_IPV4 (3)
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+      - 🇩🇪_DE_德国_IPV4
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇨🇳_CN_中国_IPV4
   - name: ♻️ 自动选择
     type: url-test
     proxies:
-      - 🇺🇸_US_美国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
       - 🇮🇹_IT_意大利_IPV4 (3)
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (9)
+      - 🇺🇸_US_美国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-      - 🇺🇸_US_美国_IPV4 (3)
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+      - 🇩🇪_DE_德国_IPV4
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇨🇳_CN_中国_IPV4
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -213,65 +220,77 @@ proxy-groups:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇺🇸_US_美国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
       - 🇮🇹_IT_意大利_IPV4 (3)
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (9)
+      - 🇺🇸_US_美国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-      - 🇺🇸_US_美国_IPV4 (3)
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+      - 🇩🇪_DE_德国_IPV4
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇨🇳_CN_中国_IPV4
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 🇺🇸_US_美国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
       - 🇮🇹_IT_意大利_IPV4 (3)
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (9)
+      - 🇺🇸_US_美国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-      - 🇺🇸_US_美国_IPV4 (3)
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+      - 🇩🇪_DE_德国_IPV4
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇨🇳_CN_中国_IPV4
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - 🇺🇸_US_美国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
       - 🇮🇹_IT_意大利_IPV4 (3)
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (9)
+      - 🇺🇸_US_美国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-      - 🇺🇸_US_美国_IPV4 (3)
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+      - 🇩🇪_DE_德国_IPV4
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇨🇳_CN_中国_IPV4
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 🇺🇸_US_美国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
       - 🇮🇹_IT_意大利_IPV4 (3)
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (9)
+      - 🇺🇸_US_美国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-      - 🇺🇸_US_美国_IPV4 (3)
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+      - 🇩🇪_DE_德国_IPV4
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇨🇳_CN_中国_IPV4
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -294,14 +313,17 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 🇺🇸_US_美国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
       - 🇮🇹_IT_意大利_IPV4 (3)
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (9)
+      - 🇺🇸_US_美国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-      - 🇺🇸_US_美国_IPV4 (3)
-      - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+      - 🇩🇪_DE_德国_IPV4
+      - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇨🇳_CN_中国_IPV4
